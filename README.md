@@ -58,7 +58,7 @@ npm run dev
 ```
 
 Then open the URL printed by Vite, usually:
-http://localhost:5173
+jarvis-voice-assistant-two.vercel.app
 
 ## How to use
 1. Allow microphone access.
